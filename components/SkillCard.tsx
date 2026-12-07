@@ -33,8 +33,13 @@ import {
   SiSpring,
   SiHibernate,
   SiSymfony,
+  SiScikitlearn,
+  SiPytorch,
+  SiLangchain,
+  SiOpenai,
 } from 'react-icons/si'
 import { FaJava } from 'react-icons/fa'
+import { HiDocumentSearch } from 'react-icons/hi'
 
 interface Skill {
   name: string
@@ -91,6 +96,11 @@ const skillIcons: Record<string, IconConfig> = {
   'matlab': { icon: <span className="text-4xl">🧮</span>, bg: 'bg-orange-50', color: 'text-orange-600' },
   'r': { icon: <SiR className="w-12 h-12" />, bg: 'bg-blue-50', color: 'text-blue-600' },
   'spss': { icon: <span className="text-4xl">📊</span>, bg: 'bg-gray-50', color: 'text-gray-600' },
+  'machine learning': { icon: <SiScikitlearn className="w-12 h-12" />, bg: 'bg-orange-50', color: 'text-orange-600' },
+  'deep learning': { icon: <SiPytorch className="w-12 h-12" />, bg: 'bg-red-50', color: 'text-red-600' },
+  'ocr': { icon: <HiDocumentSearch className="w-12 h-12" />, bg: 'bg-blue-50', color: 'text-blue-600' },
+  'rag': { icon: <SiLangchain className="w-12 h-12" />, bg: 'bg-green-50', color: 'text-green-600' },
+  'llm': { icon: <SiOpenai className="w-12 h-12" />, bg: 'bg-emerald-50', color: 'text-emerald-600' },
   'uml': { icon: <span className="text-4xl">📐</span>, bg: 'bg-indigo-50', color: 'text-indigo-600' },
   'merise': { icon: <span className="text-4xl">🗂️</span>, bg: 'bg-purple-50', color: 'text-purple-600' },
 }

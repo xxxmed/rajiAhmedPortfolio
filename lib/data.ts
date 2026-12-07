@@ -123,6 +123,11 @@ export const skillCategories = {
       { name: "MATLAB" },
       { name: "R" },
       { name: "SPSS" },
+      { name: "Machine Learning" },
+      { name: "Deep Learning" },
+      { name: "OCR" },
+      { name: "RAG" },
+      { name: "LLM" },
     ]
   },
   modeling: {
